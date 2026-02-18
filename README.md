@@ -6,3 +6,6 @@ Also i may update this from time to time if im bothered :)
 
 Heres the link to the finished website:
 https://watermelonenjoyer23.github.io/MetroTrainsFleet.github.io/
+
+credit to mptg for some images!
+https://melbournesptgallery.weebly.com
